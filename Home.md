@@ -1,6 +1,6 @@
 ## Data Structures
-### [Built-In](DataStructures/BuiltIn/BuiltIn)
-### [To Be Implemented](DataStructures/ToBeImplemented/ToBeImplemented)
+### [Built-In](BuiltIn)
+### [To Be Implemented](ToBeImplemented)
 ## [Problem-Solving Paradigms](ProblemSolvingParadigms)
 ## [Graphs](Graphs)
 ## [Math](Math)
